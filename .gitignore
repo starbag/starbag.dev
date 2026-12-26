@@ -1,0 +1,44 @@
+# Build outputs
+dist/
+.output/
+.vinxi/
+app.config.timestamp_*.js
+
+# Hosting
+.wrangler/
+.vercel/
+.netlify/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Elixir / Phoenix
+_build/
+deps/
+cover/
+/priv/static/assets/
+/priv/static/cache_manifest.json
+
+# IDEs
+.idea/
+.vscode/
+.project
+.classpath
+*.launch
+.settings/
+
+# Temporary files
+*.tmp
+*.log
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
