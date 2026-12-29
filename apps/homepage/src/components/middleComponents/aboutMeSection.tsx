@@ -1,23 +1,16 @@
 import { aboutMeData } from "../../data/about-me-data";
 import RoundedTile from "../smallComponents/RoundedTile";
+import DefaultSection from "../smallComponents/DefaultSection";
 
 export default function AboutMeSection() {
     return (
         <main class="mx-auto max-w-4xl px-4 py-12">
             {Object.values(aboutMeData).map((section) => (
-                <section class="mb-12">
-                    <p class="mb-3 text-sm font-semibold uppercase tracking-widest text-sky-600">
-                        {section.heading}
-                    </p>
-
-                    <h2 class="mb-4 text-3xl font-bold">
-                        {section.title}
-                    </h2>
-
-                    <p class="mb-6 leading-relaxed text-slate-600">
-                        {section.description}
-                    </p>
-
+                <DefaultSection
+                    heading={section.heading}
+                    title={section.title}
+                    description={section.description}
+                >
                     {section.skills && (
                         <div class="grid gap-4 sm:grid-cols-2">
                             {section.skills.map((skill) => (
@@ -35,7 +28,7 @@ export default function AboutMeSection() {
                             ))}
                         </ul>
                     )}
-                </section>
+                </DefaultSection>
             ))}
         </main>
     );

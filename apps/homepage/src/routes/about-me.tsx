@@ -1,5 +1,5 @@
 import { Title, Meta } from '@solidjs/meta';
-import AboutMeSection from '../components/middleComponents/aboutMeSection';
+import AboutMeSection from '../components/middleComponents/AboutMeSection';
 
 export default function AboutMe() {
   return (
