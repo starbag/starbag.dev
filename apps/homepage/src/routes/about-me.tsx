@@ -1,9 +1,9 @@
 import { Title, Meta } from '@solidjs/meta';
-import AboutMeSection from '../components/middleComponents/AboutMeSection';
+import AboutMeSection from '../components/sections/AboutMeSection';
 
 export default function AboutMe() {
   return (
-    <main class="mx-auto max-w-4xl px-4 py-12">
+    <main class="mx-auto">
       <Title>About Me | starbag.dev</Title>
       <Meta
         name="description"

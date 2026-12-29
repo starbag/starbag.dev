@@ -3,7 +3,7 @@ import { Loading } from 'solid-js';
 import { paths, Router } from './router';
 import './App.css';
 
-import Navigation from './components/bigComponents/Navigation';
+import Navigation from './components/layout/Navigation';
 
 export default function App() {
   return (

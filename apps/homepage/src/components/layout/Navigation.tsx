@@ -1,4 +1,4 @@
-import NavigationLink from '../smallComponents/NavigationLink';
+import NavigationLink from '../sections/NavigationLink';
 
 export default function Navigation(props: {class ?: string}) {
     return (

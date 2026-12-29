@@ -1,0 +1,463 @@
+export type Social = {
+  title: string;
+  value: string;
+  href: string;
+  aliases: string[];
+  category: string;
+};
+
+export const socialsData: Social[] = [
+  // SOCIAL MEDIA
+  {
+    title: "Instagram",
+    value: "@starbaag",
+    href: "https://instagram.com/starbaag",
+    aliases: ["ig", "insta"],
+    category: "Social Media",
+  },
+  {
+    title: "TikTok",
+    value: "@starbaag",
+    href: "https://tiktok.com/@starbaag",
+    aliases: ["tt"],
+    category: "Social Media",
+  },
+  {
+    title: "Facebook",
+    value: "username",
+    href: "https://facebook.com/username",
+    aliases: ["fb"],
+    category: "Social Media",
+  },
+  {
+    title: "X",
+    value: "@username",
+    href: "https://x.com/username",
+    aliases: ["twitter"],
+    category: "Social Media",
+  },
+  {
+    title: "Threads",
+    value: "@username",
+    href: "https://threads.net/@username",
+    aliases: [],
+    category: "Social Media",
+  },
+  {
+    title: "Snapchat",
+    value: "username",
+    href: "https://snapchat.com/add/username",
+    aliases: ["snap"],
+    category: "Social Media",
+  },
+  {
+    title: "Pinterest",
+    value: "username",
+    href: "https://pinterest.com/username",
+    aliases: [],
+    category: "Social Media",
+  },
+  {
+    title: "Reddit",
+    value: "u/username",
+    href: "https://reddit.com/user/username",
+    aliases: [],
+    category: "Social Media",
+  },
+  {
+    title: "Tumblr",
+    value: "username",
+    href: "https://username.tumblr.com",
+    aliases: [],
+    category: "Social Media",
+  },
+  {
+    title: "Bluesky",
+    value: "@username",
+    href: "https://bsky.app/profile/username",
+    aliases: ["bsky"],
+    category: "Social Media",
+  },
+  {
+    title: "Mastodon",
+    value: "@username",
+    href: "https://mastodon.social/@username",
+    aliases: [],
+    category: "Social Media",
+  },
+  {
+    title: "VK",
+    value: "username",
+    href: "https://vk.com/username",
+    aliases: ["vkontakte"],
+    category: "Social Media",
+  },
+
+  // COMMUNICATION
+  {
+    title: "Discord",
+    value: "username",
+    href: "https://discord.com/users/USER_ID",
+    aliases: ["dc"],
+    category: "Communication",
+  },
+  {
+    title: "Telegram",
+    value: "@username",
+    href: "https://t.me/username",
+    aliases: ["tg"],
+    category: "Communication",
+  },
+  {
+    title: "WhatsApp",
+    value: "Phone number",
+    href: "https://wa.me/PHONE_NUMBER",
+    aliases: ["wa"],
+    category: "Communication",
+  },
+  {
+    title: "Signal",
+    value: "@username",
+    href: "https://signal.me/",
+    aliases: [],
+    category: "Communication",
+  },
+  {
+    title: "Messenger",
+    value: "username",
+    href: "https://m.me/username",
+    aliases: [],
+    category: "Communication",
+  },
+
+  // STREAMING & VIDEO
+  {
+    title: "YouTube",
+    value: "@username",
+    href: "https://youtube.com/@username",
+    aliases: ["yt"],
+    category: "Streaming",
+  },
+  {
+    title: "Twitch",
+    value: "username",
+    href: "https://twitch.tv/username",
+    aliases: [],
+    category: "Streaming",
+  },
+  {
+    title: "Kick",
+    value: "username",
+    href: "https://kick.com/username",
+    aliases: [],
+    category: "Streaming",
+  },
+  {
+    title: "Rumble",
+    value: "username",
+    href: "https://rumble.com/user/username",
+    aliases: [],
+    category: "Streaming",
+  },
+  {
+    title: "Dailymotion",
+    value: "username",
+    href: "https://dailymotion.com/username",
+    aliases: [],
+    category: "Streaming",
+  },
+
+  // GAMING
+  {
+    title: "Steam",
+    value: "username",
+    href: "https://steamcommunity.com/id/username",
+    aliases: [],
+    category: "Gaming",
+  },
+  {
+    title: "Roblox",
+    value: "username",
+    href: "https://www.roblox.com/users/USER_ID/profile",
+    aliases: [],
+    category: "Gaming",
+  },
+  {
+    title: "Epic Games",
+    value: "username",
+    href: "https://store.epicgames.com/",
+    aliases: ["fortnite"],
+    category: "Gaming",
+  },
+  {
+    title: "Xbox",
+    value: "Gamertag",
+    href: "https://www.xbox.com/",
+    aliases: [],
+    category: "Gaming",
+  },
+  {
+    title: "PlayStation",
+    value: "Online ID",
+    href: "https://www.playstation.com/",
+    aliases: ["psn", "ps"],
+    category: "Gaming",
+  },
+  {
+    title: "NameMC",
+    value: "Minecraft username",
+    href: "https://namemc.com/profile/username",
+    aliases: ["minecraft", "mc"],
+    category: "Gaming",
+  },
+  {
+    title: "Speedrun.com",
+    value: "username",
+    href: "https://www.speedrun.com/users/username",
+    aliases: [],
+    category: "Gaming",
+  },
+
+  // DEVELOPMENT
+  {
+    title: "GitHub",
+    value: "github.com/starbag",
+    href: "https://github.com/starbag",
+    aliases: ["gh"],
+    category: "Development",
+  },
+  {
+    title: "GitLab",
+    value: "username",
+    href: "https://gitlab.com/username",
+    aliases: [],
+    category: "Development",
+  },
+  {
+    title: "Bitbucket",
+    value: "username",
+    href: "https://bitbucket.org/username",
+    aliases: [],
+    category: "Development",
+  },
+  {
+    title: "CodePen",
+    value: "username",
+    href: "https://codepen.io/username",
+    aliases: [],
+    category: "Development",
+  },
+  {
+    title: "Stack Overflow",
+    value: "username",
+    href: "https://stackoverflow.com/users/USER_ID/username",
+    aliases: ["stackoverflow", "so"],
+    category: "Development",
+  },
+  {
+    title: "Dev.to",
+    value: "@username",
+    href: "https://dev.to/username",
+    aliases: ["devto"],
+    category: "Development",
+  },
+  {
+    title: "Hashnode",
+    value: "username",
+    href: "https://hashnode.com/@username",
+    aliases: [],
+    category: "Development",
+  },
+  {
+    title: "Replit",
+    value: "username",
+    href: "https://replit.com/@username",
+    aliases: [],
+    category: "Development",
+  },
+
+  // MUSIC
+  {
+    title: "Spotify",
+    value: "username",
+    href: "https://open.spotify.com/user/username",
+    aliases: [],
+    category: "Music",
+  },
+  {
+    title: "SoundCloud",
+    value: "username",
+    href: "https://soundcloud.com/username",
+    aliases: [],
+    category: "Music",
+  },
+  {
+    title: "Apple Music",
+    value: "username",
+    href: "https://music.apple.com/",
+    aliases: [],
+    category: "Music",
+  },
+  {
+    title: "Bandcamp",
+    value: "username",
+    href: "https://username.bandcamp.com",
+    aliases: [],
+    category: "Music",
+  },
+  {
+    title: "Last.fm",
+    value: "username",
+    href: "https://last.fm/user/username",
+    aliases: [],
+    category: "Music",
+  },
+  {
+    title: "Deezer",
+    value: "username",
+    href: "https://www.deezer.com/",
+    aliases: [],
+    category: "Music",
+  },
+
+  // CREATIVE
+  {
+    title: "Behance",
+    value: "username",
+    href: "https://behance.net/username",
+    aliases: [],
+    category: "Creative",
+  },
+  {
+    title: "Dribbble",
+    value: "username",
+    href: "https://dribbble.com/username",
+    aliases: [],
+    category: "Creative",
+  },
+  {
+    title: "ArtStation",
+    value: "username",
+    href: "https://artstation.com/username",
+    aliases: [],
+    category: "Creative",
+  },
+  {
+    title: "DeviantArt",
+    value: "username",
+    href: "https://deviantart.com/username",
+    aliases: [],
+    category: "Creative",
+  },
+  {
+    title: "Flickr",
+    value: "username",
+    href: "https://flickr.com/people/username",
+    aliases: [],
+    category: "Creative",
+  },
+
+  // PROFESSIONAL
+  {
+    title: "LinkedIn",
+    value: "username",
+    href: "https://linkedin.com/in/username",
+    aliases: ["li"],
+    category: "Professional",
+  },
+  {
+    title: "Medium",
+    value: "@username",
+    href: "https://medium.com/@username",
+    aliases: [],
+    category: "Professional",
+  },
+  {
+    title: "Substack",
+    value: "username",
+    href: "https://username.substack.com",
+    aliases: [],
+    category: "Professional",
+  },
+
+  // CREATOR SUPPORT
+  {
+    title: "Patreon",
+    value: "username",
+    href: "https://patreon.com/username",
+    aliases: [],
+    category: "Creator",
+  },
+  {
+    title: "Ko-fi",
+    value: "username",
+    href: "https://ko-fi.com/username",
+    aliases: [],
+    category: "Creator",
+  },
+  {
+    title: "Buy Me a Coffee",
+    value: "username",
+    href: "https://buymeacoffee.com/username",
+    aliases: ["bmac"],
+    category: "Creator",
+  },
+
+  // BIO / PROFILE PLATFORMS
+  {
+    title: "guns.lol",
+    value: "guns.lol/username",
+    href: "https://guns.lol/username",
+    aliases: ["guns", "bio", "biolink"],
+    category: "Bio Links",
+  },
+  {
+    title: "ammo.lol",
+    value: "ammo.lol/username",
+    href: "https://ammo.lol/username",
+    aliases: ["ammo", "bio", "biolink"],
+    category: "Bio Links",
+  },
+  {
+    title: "Linktree",
+    value: "username",
+    href: "https://linktr.ee/username",
+    aliases: ["link tree"],
+    category: "Bio Links",
+  },
+  {
+    title: "Beacons",
+    value: "username",
+    href: "https://beacons.ai/username",
+    aliases: [],
+    category: "Bio Links",
+  },
+  {
+    title: "Carrd",
+    value: "username",
+    href: "https://username.carrd.co",
+    aliases: [],
+    category: "Bio Links",
+  },
+  {
+    title: "about.me",
+    value: "username",
+    href: "https://about.me/username",
+    aliases: [],
+    category: "Bio Links",
+  },
+  {
+    title: "e-z.bio",
+    value: "username",
+    href: "https://e-z.bio/username",
+    aliases: [],
+    category: "Bio Links",
+  },
+  {
+    title: "Miwa.lol",
+    value: "username",
+    href: "https://miwa.lol/username",
+    aliases: [],
+    category: "Bio Links",
+  },
+];
