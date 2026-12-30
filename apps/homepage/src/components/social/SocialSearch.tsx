@@ -1,3 +1,4 @@
+
 import { createSignal, createMemo, For, Show } from "solid-js";
 import { socialsData } from "../../data/socialsData";
 
@@ -27,15 +28,16 @@ export default function SocialSearch() {
         value={search()}
         onInput={(event) => setSearch(event.currentTarget.value)}
         placeholder="Search social media..."
-        class="w-full rounded-xl border border-slate-200 p-3 outline-none focus:border-sky-500"
+        aria-label="Search social media"
+        class="w-full rounded-xl border border-[var(--input-border)] bg-[var(--input-background)] p-3 text-[var(--text-primary)] placeholder:text-[var(--text-muted)] outline-none transition-colors focus:border-[var(--accent)]"
       />
 
-      <div class="mt-4 max-h-[450px] overflow-y-auto space-y-3 pr-2">
+      <div class="mt-4 max-h-[450px] space-y-3 overflow-y-auto pr-2">
         <Show when={search().trim().length > 0}>
           <Show
             when={filteredSocials().length > 0}
             fallback={
-              <p class="text-sm text-slate-500">
+              <p class="text-sm text-[var(--text-muted)]">
                 No social media found.
               </p>
             }
@@ -46,19 +48,21 @@ export default function SocialSearch() {
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="flex items-center justify-between rounded-xl border border-slate-200 p-4 transition hover:border-sky-500 hover:bg-slate-50"
+                  class="group flex items-center justify-between rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 transition-all duration-200 hover:border-[var(--accent)] hover:bg-[var(--surface-hover)]"
                 >
                   <div>
-                    <h3 class="font-semibold text-slate-900">
+                    <h3 class="font-semibold text-[var(--text-primary)] transition-colors group-hover:text-[var(--accent)]">
                       {social.title}
                     </h3>
 
-                    <p class="text-sm text-slate-500">
+                    <p class="text-sm text-[var(--text-secondary)]">
                       {social.value}
                     </p>
                   </div>
 
-                  <span class="text-sky-600">↗</span>
+                  <span class="text-[var(--accent)] transition-transform duration-200 group-hover:translate-x-1">
+                    ↗
+                  </span>
                 </a>
               )}
             </For>

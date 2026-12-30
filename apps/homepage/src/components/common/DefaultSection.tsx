@@ -7,12 +7,15 @@ type DefaultSectionProps = {
   heading?: string;
   title?: string;
   description?: string;
+  additional?: string;
+  additionalClassName?: string;
+  additionalHref?: string;
   children?: JSX.Element;
   [key: string]: DataValue | JSX.Element;
 };
 
 export default function DefaultSection(props: DefaultSectionProps) {
-  const excluded = ["heading", "title", "description", "children"];
+  const excluded = ["heading", "title", "description", "additional", "additionalClassName", "additionalHref", "children"];
 
   return (
     <section class="mb-12">
@@ -33,6 +36,24 @@ export default function DefaultSection(props: DefaultSectionProps) {
           {props.description}
         </p>
       </Show>
+
+    <Show when={props.additional}>
+      <Show
+        when={props.additionalHref}
+        fallback={
+          <span class={`text-sm font-semibold text-[var(--accent)] ${props.additionalClassName ?? ""}`}>
+            {props.additional}
+          </span>
+        }
+      >
+        <a
+          href={props.additionalHref!}
+          class={`text-sm font-semibold text-[var(--accent)] hover:text-[var(--accent-hover)] ${props.additionalClassName ?? ""}`}
+        >
+          {props.additional}
+        </a>
+      </Show>
+    </Show>
 
       <div class="space-y-6">
         <For each={Object.entries(props).filter(([key]) => !excluded.includes(key))}>

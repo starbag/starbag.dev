@@ -7,7 +7,7 @@ import { contactData } from "../data/contactData";
 
 export default function Contact() {
   return (
-    <main class="mx-auto max-w-5xl px-4 py-12">
+    <main class="mx-auto max-w-5xl px-6 py-16">
       <Title>Contact | starbag.dev</Title>
 
       <Meta
