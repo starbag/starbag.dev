@@ -35,18 +35,23 @@ export default function RenderData(props: RenderDataProps): JSX.Element {
 
   return (
     <Show when={data() !== null && data() !== undefined}>
-      {typeof data() === "string" || typeof data() === "number" ? (
-        <div class="space-y-1">
-          <Show when={props.label}>
-            <p class="text-sm font-semibold text-slate-500">
-              {formatLabel(props.label!)}
-            </p>
-          </Show>
-
-          <p class="leading-relaxed text-slate-600">
-            {String(data())}
+    {typeof data() === "string" || typeof data() === "number" ? (
+      <div class="space-y-1">
+        <Show
+          when={
+            props.label &&
+            !["title", "description"].includes(props.label.toLowerCase())
+          }
+        >
+          <p class="text-sm font-semibold text-slate-500">
+            {formatLabel(props.label!)}
           </p>
-        </div>
+        </Show>
+
+        <p class="leading-relaxed text-slate-600">
+          {String(data())}
+        </p>
+      </div>
       ) : Array.isArray(data()) ? (
         <div class="grid gap-4 sm:grid-cols-2">
           <For each={data() as DataValue[]}>
@@ -83,17 +88,22 @@ export default function RenderData(props: RenderDataProps): JSX.Element {
         </div>
       ) : isObject() ? (
         <div class="space-y-4">
-          <Show when={props.label}>
-            <h3 class="font-semibold text-slate-900">
+          <Show
+            when={
+              props.label &&
+              !["title", "description"].includes(props.label.toLowerCase())
+            }
+          >
+            <p class="text-sm font-semibold text-slate-500">
               {formatLabel(props.label!)}
-            </h3>
+            </p>
           </Show>
 
           <For each={Object.entries(data() as Record<string, DataValue>)}>
             {([key, value]) => (
               <RenderData data={value} label={key} />
             )}
-          </For>
+          </For>          
         </div>
       ) : null}
     </Show>
