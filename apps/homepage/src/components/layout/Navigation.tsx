@@ -1,4 +1,5 @@
 import NavigationLink from '../sections/NavigationLink';
+import ThemeToggle from './ThemeToggle';
 
 export default function Navigation(props: {class ?: string}) {
     return (
@@ -8,6 +9,7 @@ export default function Navigation(props: {class ?: string}) {
             <NavigationLink navigationName="Tech Stack" />
             <NavigationLink navigationName="About Me" />
             <NavigationLink navigationName="Contact" />
+            <ThemeToggle/>
         </nav>
     )
 }
