@@ -1,44 +1,120 @@
-# Build outputs
+
+# ==========================================
+# Dependencies
+# ==========================================
+
+node_modules/
+deps/
+_build/
+vendor/
+
+# ==========================================
+# Build output
+# ==========================================
+
 dist/
 .output/
-.vinxi/
-app.config.timestamp_*.js
+.vite/
+.next/
+.nuxt/
+.cache/
 
-# Hosting
-.wrangler/
-.vercel/
-.netlify/
-
+# ==========================================
 # Environment variables and secrets
+# ==========================================
+
 .env
 .env.*
 !.env.example
-!.env.sample
+*.secret.exs
 
-# Dependencies
-node_modules/
-.pnpm-store/
+# ==========================================
+# Elixir / Erlang / Phoenix
+# ==========================================
 
-# Elixir / Phoenix
-_build/
-deps/
+.cover/
 cover/
+doc/
+.elixir_ls/
+erl_crash.dump
+*.ez
+*.beam
+
+# Phoenix generated assets
 /priv/static/assets/
 /priv/static/cache_manifest.json
 
-# IDEs
-.idea/
-.vscode/
-.project
-.classpath
-*.launch
-.settings/
+# ==========================================
+# Testing and coverage
+# ==========================================
 
-# Temporary files
-*.tmp
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+
+# ==========================================
+# Logs
+# ==========================================
+
 *.log
-.cache/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
 
-# OS
+# ==========================================
+# IDEs and editors
+# ==========================================
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# Operating systems
+# ==========================================
+
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
 Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Cloudflare / Wrangler
+# ==========================================
+
+.wrangler/
+.dev.vars
+.dev.vars.*
+
+# ==========================================
+# Temporary files
+# ==========================================
+
+tmp/
+temp/
+*.tmp
+*.bak
+*.old
+
+# ==========================================
+# Database
+# ==========================================
+
+*.sqlite
+*.sqlite3
+*.db
+
+# ==========================================
+# Miscellaneous
+# ==========================================
+
+*.pid
+*.seed

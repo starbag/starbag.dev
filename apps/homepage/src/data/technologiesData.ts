@@ -86,11 +86,11 @@ export const technologiesData: TechnologyCategory[] = [
         },
       {
         name: "UE",
-        icon: "/icons/technologies/unity.svg",
+        icon: "/icons/technologies/unrealengine.svg",
         },
       {
         name: "Godot",
-        icon: "/icons/technologies/unity.svg",
+        icon: "/icons/technologies/godotengine.svg",
         },
     ],
   },

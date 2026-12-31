@@ -21,7 +21,6 @@ export default function Navigation(props: NavigationProps) {
         <div class="flex flex-wrap items-center gap-5">
           <NavigationLink navigationName="Home" />
           <NavigationLink navigationName="Projects" />
-          <NavigationLink navigationName="Tech Stack" />
           <NavigationLink navigationName="About Me" />
           <NavigationLink navigationName="Contact" />
           <ThemeToggle />
