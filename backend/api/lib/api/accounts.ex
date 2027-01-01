@@ -14,6 +14,22 @@ defmodule Api.Accounts do
     |> Repo.insert()
   end
 
+  def authenticate_user(email, password) do
+    user = Repo.get_by(User, email: email)
+
+    case user do
+      %User{} = user ->
+        if User.valid_password?(user, password) do
+          {:ok, user}
+        else
+          {:error, :invalid_credentials}
+        end
+
+      nil ->
+        {:error, :invalid_credentials}
+    end
+  end
+
   @doc """
   Returns the list of users.
 

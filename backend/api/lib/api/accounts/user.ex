@@ -29,6 +29,13 @@ defmodule Api.Accounts.User do
     |> hash_password()
   end
 
+  def valid_password?(%__MODULE__{password_hash: password_hash}, password)
+    when is_binary(password_hash) and is_binary(password) do
+      Argon2.verify_pass(password, password_hash)
+    end
+
+  def valid_password?(_, _), do: false
+
   defp hash_password(changeset) do
     if changeset.valid? do
       case get_change(changeset, :password) do

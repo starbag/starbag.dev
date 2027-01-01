@@ -33,4 +33,27 @@ defmodule ApiWeb.AuthController do
     |> put_status(:bad_request)
     |> json(%{error: "Invalid request format"})
   end
+
+  def login(conn, %{"user" => user_params}) do
+    email = Map.get(user_params, "email")
+    password = Map.get(user_params, "password")
+
+    case Api.Accounts.authenticate_user(email, password) do
+      {:ok, user} ->
+        conn
+        |> put_status(:ok)
+        |> json(%{
+          message: "Login successful",
+          user: %{
+            id: user.id,
+            email: user.email
+          }
+        })
+
+      {:error, :invalid_credentials} ->
+        conn
+        |> put_status(:unauthorized)
+        |> json(%{error: "Invalid email or password"})
+    end
+  end
 end
