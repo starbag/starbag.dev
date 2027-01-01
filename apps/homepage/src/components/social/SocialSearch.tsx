@@ -1,4 +1,3 @@
-
 import { createSignal, createMemo, For, Show } from "solid-js";
 import { socialsData } from "../../data/socialsData";
 
@@ -48,20 +47,24 @@ export default function SocialSearch() {
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="group flex items-center justify-between rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 transition-all duration-200 hover:border-[var(--accent)] hover:bg-[var(--surface-hover)]"
+                  class="group flex items-center justify-between rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 text-left transition-all duration-200 hover:border-[var(--accent)] hover:bg-[var(--surface-hover)]"
                 >
-                  <div>
-                    <h3 class="font-semibold text-[var(--text-primary)] transition-colors group-hover:text-[var(--accent)]">
+                  <div class="min-w-0 flex-1 text-left">
+                    <h3 class="text-left font-semibold text-[var(--text-primary)] transition-colors group-hover:text-[var(--accent)]">
                       {social.title}
                     </h3>
 
-                    <p class="text-sm text-[var(--text-secondary)]">
+                    <p class="text-left text-sm text-[var(--text-secondary)]">
                       {social.value}
                     </p>
                   </div>
 
-                  <span class="text-[var(--accent)] transition-transform duration-200 group-hover:translate-x-1">
-                    ↗
+                  <span class="ml-4 shrink-0 text-[var(--accent)] transition-transform duration-200 group-hover:translate-x-1">
+                    <img
+                      src="/icons/ui/move-up-right.svg"
+                      aria-hidden="true"
+                      class="h-4 w-4"
+                    />
                   </span>
                 </a>
               )}
